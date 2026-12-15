@@ -1,0 +1,4 @@
+[project]
+name = "durek"
+version = "0.1.0"
+description = "durek: compact csv utility for utf8 bom (python)"
